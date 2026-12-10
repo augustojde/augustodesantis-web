@@ -19,7 +19,8 @@ Cerca de 30 años en seguridad operacional, investigación de accidentes y gesti
 
 ## Obras y activos
 - Más allá del riesgo (CICCUS, 2025)
-- Rethinking Safety in Complex Sociotechnical Systems (CRC Press, 2027)
+- Rethinking Safety in Complex Sociotechnical Systems (CRC Press, lanzamiento 11 de enero de 2027, ISBN 9781041411093), edición en inglés de Más allá del riesgo
+- Más allá del riesgo: Declaración 800-2026 de la Legislatura de la Ciudad Autónoma de Buenos Aires (Expte. 3300-D-2026, sanción 3 de diciembre de 2026)
 - Mano a mano, accidentes de aviación en primera persona (1914-2019), 2021, declarado de Interés Cultural por el Senado de la Nación
 - Modelo FAP de Seguridad Sistémica
 - FAP Global Consulting LLC
@@ -39,7 +40,7 @@ Cerca de 30 años en seguridad operacional, investigación de accidentes y gesti
 - Las organizaciones seguras desarrollan capacidad para anticipar, comprender, absorber y adaptarse.
 
 ## English
-Aviation accident investigator and systemic safety specialist working across aviation and healthcare. Former National Director of Aviation Occurrence Investigation in Argentina. Author of Rethinking Safety in Complex Sociotechnical Systems (CRC Press).
+Aviation accident investigator and systemic safety specialist working across aviation and healthcare. Former National Director of Aviation Occurrence Investigation in Argentina. Author of Rethinking Safety in Complex Sociotechnical Systems (CRC Press, January 2027), the English edition of Más allá del riesgo, which the Buenos Aires City Legislature recognized in Declaration 800-2026.
 
 ## Contacto
 - Sitio: https://www.augustodesantis.com.ar
@@ -49,6 +50,7 @@ Aviation accident investigator and systemic safety specialist working across avi
 - https://www.instagram.com/augusto.safety/
 
 ## Páginas principales
+- Libro (Más allá del riesgo / Rethinking Safety): https://www.augustodesantis.com.ar/libro.html
 - Conferencias: https://www.augustodesantis.com.ar/speaker.html
 - Servicios y consultoría: https://www.augustodesantis.com.ar/servicios.html
 - Seguridad del paciente y gestión de riesgos en salud: https://www.augustodesantis.com.ar/salud.html
